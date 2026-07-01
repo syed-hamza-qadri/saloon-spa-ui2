@@ -1,0 +1,6 @@
+{
+  "name": "Okinawa Beauty Salon",
+  "description": "Okinawa Beauty Salon - Professional skin, hair, and body treatments for visible, lasting results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
